@@ -3,21 +3,21 @@
 ## Chess Game
 - [ ] Play through a round of chess
   - [ ] Check for valid movement (for ordinary rules)
-    - [ ] Can't move into your own pieces
-    - [ ] Pawn movement
-      - [ ] Normal movement
-      - [ ] Initial double move
-      - [ ] Normal attack move
-      - [ ] En passent
-    - [ ] Rook movement
-    - [ ] Knight movement
-    - [ ] Bishop movement
-    - [ ] Queen movement
+    - [x] Can't move into your own pieces
+    - [x] Pawn movement
+      - [x] Normal movement
+      - [x] Initial double move
+      - [x] Normal attack move
+      - [x] En passent
+    - [x] Rook movement
+    - [x] Knight movement
+    - [x] Bishop movement
+    - [x] Queen movement
     - [ ] King movement
-      - [ ] Normal movement
-      - [ ] Don't allow moving into check
+      - [x] Normal movement
+      - [x] Don't allow moving into check
       - [ ] Castling
-  - [ ] Alternate through player turns
+  - [x] Alternate through player turns
   - [ ] If move would result in promotion, prompt for choice
   - [ ] Check for end condition
     - [ ] Check for win
@@ -30,8 +30,8 @@
 - [ ] Alter rules based on custom rules set when starting game
 
 - [ ] Option: Show graveyard of lost pieces
-- [ ] Option: Highlight tiles that are allowed moves
-- [ ] Option: Show tile numbers
+- [x] Option: Highlight tiles that are allowed moves
+- [x] Option: Show tile numbers
 
 - [ ] When game is completed, save replay and record stats
 - [ ] If players have not played a turn for a certain amount of time, close game
@@ -41,7 +41,7 @@
 ## Finding a Game
 - [ ] Create a request for a new game with random player
 - [ ] Create a request for a new game with friend
-- [ ] Start a hotseat game
+- [x] Start a hotseat game
 - [ ] Do not allow starting anything but a hotseat game before confirming account
 
 - [ ] See how many players are looking for a game of a specific type
@@ -99,8 +99,8 @@
   - [ ] Ensure that email address is not taken
   - [ ] Ensure that username is not taken
   - [ ] Email confirmation of account
-- [ ] Log in with account
-- [ ] Log out with account
+- [x] Log in with account
+- [x] Log out with account
 - [ ] Delete account
 - [ ] Change user information
   - [ ] Change password
