@@ -43,6 +43,7 @@
 - [ ] Create a request for a new game with friend
 - [x] Start a hotseat game
 - [ ] Do not allow starting anything but a hotseat game before confirming account
+- [ ] Be able to cancel existing request for a new game
 
 - [ ] See how many players are looking for a game of a specific type
 - [ ] See stats of how many games have been played recently of a specific type
