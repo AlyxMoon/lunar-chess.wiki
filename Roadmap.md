@@ -1,8 +1,28 @@
-# Chess Game
+# Roadmap
+
+## Chess Game
 - [ ] Play through a round of chess
-  - [ ] Check whether move is valid
+  - [ ] Check for valid movement (for ordinary rules)
+    - [ ] Can't move into your own pieces
+    - [ ] Pawn movement
+      - [ ] Normal movement
+      - [ ] Initial double move
+      - [ ] Normal attack move
+      - [ ] En passent
+    - [ ] Rook movement
+    - [ ] Knight movement
+    - [ ] Bishop movement
+    - [ ] Queen movement
+    - [ ] King movement
+      - [ ] Normal movement
+      - [ ] Don't allow moving into check
+      - [ ] Castling
+  - [ ] Alternate through player turns
   - [ ] If move would result in promotion, prompt for choice
-  - [ ] Check for win condition
+  - [ ] Check for end condition
+    - [ ] Check for win
+    - [ ] Check for loss
+    - [ ] Check for draw
 
 - [ ] Save game on server after every turn
 
@@ -18,7 +38,7 @@
   - [ ] TODO @alyxmoon: Figure out how match is decided when automatically closed
   - [ ] TODO @alyxmoon: Figure out how long to wait
 
-# Finding a Game
+## Finding a Game
 - [ ] Create a request for a new game with random player
 - [ ] Create a request for a new game with friend
 - [ ] Start a hotseat game
@@ -74,7 +94,7 @@
   - TODO @alyxmoon: Fill out unorthodox rules and give them a DTI score
 
 
-# User Profile Management
+## User Profile Management
 - [ ] Register account
   - [ ] Ensure that email address is not taken
   - [ ] Ensure that username is not taken
@@ -92,7 +112,7 @@
 - [ ] See previous completed games for the player
 - [ ] See stats for player
 
-# App notifications
+## App notifications
 - [ ] Enable notifications for desktop
 - [ ] Enable notifications for mobile
 - [ ] Send notification when a game request has been received
@@ -104,18 +124,18 @@
 - [ ] Send notification when a friend request has been sent
 - [ ] Send notification when a friend request has been accepted
 
-# Leaderboards
+## Leaderboards
 - [ ] See top players globally
 - [ ] See top players among friends
 - [ ] See stats per game type
   - [ ] See number of games played for this type
 
-# Game Replays
+## Game Replays
 - [ ] See game replays for a specific players
 - [ ] See most recent replays for all players
 - [ ] Get a specific replay based on replay ID
 
-# Saving A Game Replay
+## Saving A Game Replay
 - [ ] Save game type
 - [ ] Save initial board position
 - [ ] Save history of moves
