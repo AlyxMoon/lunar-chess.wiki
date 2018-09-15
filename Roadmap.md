@@ -39,8 +39,12 @@
   - [ ] TODO @alyxmoon: Figure out how long to wait
 
 ## Finding a Game
-- [ ] Create a request for a new game with random player
-- [ ] Create a request for a new game with friend
+- [ ] Add ability to create a request for games
+  - [x] Unranked game with random players
+  - [ ] Ranked game with random players
+  - [ ] Unranked game with friends
+  - [ ] Ranked game with friends
+- [ ] Add ability to start a game with somebody based on existing requests
 - [x] Start a hotseat game
 - [ ] Do not allow starting anything but a hotseat game before confirming account
 - [ ] Be able to cancel existing request for a new game
@@ -112,6 +116,7 @@
 - [ ] List of active games for the player
 - [ ] See previous completed games for the player
 - [ ] See stats for player
+- [x] Keep user session so they do not have to log in after visiting app
 
 ## App notifications
 - [ ] Enable notifications for desktop
